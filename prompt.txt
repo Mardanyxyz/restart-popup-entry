@@ -1,0 +1,1 @@
+Entrants write a single plain-text line of at most 199 characters: a painfully relatable, brutally honest 'Restart Required to Install Updates' notification popping up right when you have 40 unsaved tabs open. No code required. A judge model pairs lines head-to-head and ranks them on wit, comedic timing, and painful realism.
